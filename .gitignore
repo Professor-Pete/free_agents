@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+node_modules/
+dist/
+.DS_Store
+
+# Python virtualenvs
+.venv/
+venv/
+
+# Editor / tooling
+.claude/
+.vscode/
+.idea/
+
+# Regenerate with the table scripts
+table/*.html

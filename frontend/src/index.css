@@ -1,0 +1,11 @@
+/* Minimal reset -- all real styling lives in App.css. */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
